@@ -1,0 +1,542 @@
+{
+  "Common": {
+    "home": "Ana Sayfa"
+  },
+  "Navigation": {
+    "home": "Ana Sayfa",
+    "services": "Hizmetlerimiz",
+    "team": "Ekibimiz",
+    "about": "Hakkımızda",
+    "blog": "Blog",
+    "contact": "İletişim"
+  },
+  "Footer": {
+    "title1": "ÇOLAK",
+    "title2": "KURU",
+    "subtitle": "Avukatlık Ortaklığı · Ankara",
+    "desc": "Ceza, ticaret, iş ve bilişim hukuku alanlarında Ankara merkezli hukuki danışmanlık.",
+    "services": "Hizmetler",
+    "corporate": "Kurumsal",
+    "contact": "İletişim",
+    "address1": "Kızılay Mahallesi, Atatürk Bulvarı No:XX",
+    "address2": "Çankaya, Ankara 06420",
+    "hours": "Pzt–Cuma, 09:00–18:00",
+    "rights": "© {year} ÇOLAK & KURU Avukatlık Ortaklığı · Tüm Hakları Saklıdır."
+  },
+  "HomePage": {
+    "heroLocation": "ANKARA · TÜRKİYE",
+    "heroTitle1": "Hukuki Mükemmeliyette",
+    "heroTitle2": "Güvenilir Ortağınız.",
+    "heroSubtitle": "Ceza, ticaret, iş ve bilişim hukuku alanlarında Ankara merkezli avukatlık ortaklığı.",
+    "btnServices": "Hizmetlerimizi İnceleyin",
+    "btnContact": "İletişime Geçin",
+    "whatWeDo": "Ne Yapıyoruz",
+    "practiceAreas": "Uzmanlık Alanlarımız",
+    "practiceDesc": "Karmaşık hukuki ihtilaflarda ve kritik iş süreçlerinde müvekkillerimizin beklentilerini karşılayan, butik bir özenle tasarlanmış derin uzmanlık alanlarımız.",
+    "viewAll": "Tüm Hizmetler",
+    "viewService": "İnceleyin",
+    "aboutLabel": "Büromuz Hakkında",
+    "aboutTitle1": "Ankara'da Köklü,",
+    "aboutTitle2": "Uluslararası Standartlarda.",
+    "aboutDesc1": "ÇOLAK & KURU Avukatlık Ortaklığı, Ankara merkezinde faaliyet gösteren, müvekkil odaklı yaklaşımıyla öne çıkan bir hukuk bürosudur.",
+    "aboutDesc2": "Büromuz; ceza hukuku, ticaret hukuku, iş hukuku, bilişim hukuku ve kişisel verilerin korunması alanlarında derinlemesine uzmanlık sunmaktadır. Uluslararası standartlarda hizmet kalitesini yerel hukuk bilgisiyle harmanlıyoruz.",
+    "btnAbout": "Hakkımızda",
+    "teamLabel": "Ekibimiz",
+    "teamTitle": "Ortaklarımız",
+    "viewProfile": "Profili Görüntüle",
+    "blogLabel": "Makaleler",
+    "blogTitle": "Hukuki Gündem",
+    "allArticles": "Tüm Makaleler",
+    "readMore": "Okumaya Devam Et",
+    "ctaTitle1": "Hukuki danışmanlık için",
+    "ctaTitle2": "bizimle iletişime geçin.",
+    "ctaBtn": "İletişim Formu"
+  },
+  "AboutPage": {
+    "title": "Hakkımızda",
+    "breadcrumb": "Hakkımızda",
+    "label": "Büromuz",
+    "heading1": "ÇOLAK & KURU",
+    "heading2": "Avukatlık Ortaklığı",
+    "p1": "ÇOLAK & KURU Avukatlık Ortaklığı, Ankara merkezinde faaliyet gösteren bağımsız bir hukuk bürosudur. İki kurucu ortak tarafından kurulan büromuz, uluslararası hukuk bürolarının hizmet kalitesini Türkiye'nin hukuki ortamına taşıma vizyonuyla yola çıkmıştır.",
+    "p2": "Ceza hukuku, ticaret ve şirketler hukuku, iş ve işçi hukuku, bilişim hukuku ile kişisel verilerin korunması (KVKK) alanlarında uzmanlaşmış olan büromuz; hem bireysel hem de kurumsal müvekkillerine kapsamlı hukuki danışmanlık sunmaktadır.",
+    "p3": "Ankara'nın idari ve yargısal merkez konumu, büromuzun rekabet avantajını güçlendirmektedir. Yargı mercilerine ve idari otoritelere yakınlığımız, müvekkillerimize daha hızlı ve etkili hukuki çözümler sunmamızı sağlamaktadır.",
+    "missionLabel": "İlkelerimiz",
+    "missionTitle": "Misyonumuz & Değerlerimiz",
+    "missionDesc": "Hukuki mükemmeliyeti, etik ilkelerle ve müvekkil odaklı yaklaşımla birleştiriyoruz.",
+    "whyLabel": "Fark Yaratan",
+    "whyTitle": "Neden ÇOLAK & KURU?",
+    "processLabel": "Sürecimiz",
+    "processTitle": "Çalışma Yöntemimiz",
+    "ethicsLabel": "Taahhüdümüz",
+    "ethicsTitle": "Etik İlkelerimiz",
+    "ethicsDesc": "Büromuz, Türkiye Barolar Birliği Meslek Kuralları ile Avukatlık Kanunu'nda düzenlenen tüm etik ilkelere tam uyum içinde faaliyet göstermektedir. Gizlilik, tarafsızlık ve bağımsızlık; mesleki etik anlayışımızın temel taşlarını oluşturmaktadır. Müvekkil bilgilerinin korunması, çıkar çatışmalarından kaçınılması ve dürüstlük ilkesi doğrultusunda hareket edilmesi büromuzun vazgeçilmez taahhütleridir."
+  },
+  "HomePageArrays": {
+    "practiceAreas": [
+      {
+        "id": "ceza-hukuku",
+        "title": "Ceza Hukuku",
+        "desc": "Soruşturma ve kovuşturma süreçlerinde güçlü savunma. Ağır ceza davalarında tutukluluk kaldırma ve uzlaşma süreçleri."
+      },
+      {
+        "id": "ticaret-hukuku",
+        "title": "Ticaret & Şirketler Hukuku",
+        "desc": "Şirket kuruluşu, ticari sözleşmeler, ortaklık anlaşmazlıkları ve M&A işlemlerinde kapsamlı hukuki destek."
+      },
+      {
+        "id": "is-hukuku",
+        "title": "İş ve İşçi Hukuku",
+        "desc": "İş sözleşmeleri, işe iade davaları, kıdem/ihbar tazminatı ve iş güvencesi konularında uzman danışmanlık."
+      },
+      {
+        "id": "bilisim-hukuku",
+        "title": "Bilişim Hukuku",
+        "desc": "Siber suçlar, elektronik ticaret, dijital sözleşmeler ve sosyal medya hukuku alanlarında güncel uzmanlık."
+      },
+      {
+        "id": "kvkk",
+        "title": "KVKK & Veri Koruma",
+        "desc": "6698 sayılı Kanun uyum danışmanlığı, VERBİS kaydı, veri ihlali bildirimi ve DPA hazırlama hizmetleri."
+      }
+    ],
+    "team": [
+      {
+        "name": "Av. Melih Çolak",
+        "title": "Kurucu Ortak",
+        "bio": "Ceza hukuku ve ticaret hukuku alanlarında uzman. Gazi Üniversitesi Hukuk Fakültesi mezunu. Ankara Barosu üyesi.",
+        "areas": ["Ceza Hukuku", "Ticaret Hukuku"]
+      },
+      {
+        "name": "Av. Yağmur Çolak",
+        "title": "Kurucu Ortak",
+        "bio": "Bilişim hukuku ve KVKK alanlarında uzman. Gazi Üniversitesi Hukuk Fakültesi mezunu. Ankara Barosu üyesi.",
+        "areas": ["Bilişim Hukuku", "KVKK"]
+      }
+    ],
+    "blog": [
+      {
+        "slug": "kvkk-2024-guncellemeler",
+        "date": "12 Ocak 2024",
+        "category": "KVKK",
+        "title": "KVKK'da 2024 Değişiklikleri: İşletmenizi Etkileyen Yeni Yükümlülükler",
+        "excerpt": "Kişisel Verileri Koruma Kurulu'nun 2024 başında yayımladığı yeni rehber kararlar, özellikle e-ticaret sektöründe faaliyet gösteren işletmeler için ciddi yükümlülükler doğurmaktadır."
+      },
+      {
+        "slug": "ticari-sozlesme-kritik-maddeler",
+        "date": "28 Aralık 2023",
+        "category": "Ticaret Hukuku",
+        "title": "Ticari Sözleşmelerde Dikkat Edilmesi Gereken 5 Kritik Madde",
+        "excerpt": "Her ticari ilişkinin temelini oluşturan sözleşmelerde gözden kaçırılabilecek maddeler, ilerleyen süreçte ciddi hukuki ve mali sonuçlar doğurabilir."
+      },
+      {
+        "slug": "ise-iade-davasi-sureci",
+        "date": "15 Aralık 2023",
+        "category": "İş Hukuku",
+        "title": "İşe İade Davası Süreci: Adım Adım Hukuki Rehber",
+        "excerpt": "Haksız fesih durumunda çalışanların başvurabileceği işe iade davası, belirli süre ve şartlara bağlıdır. Dava sürecinin nasıl ilerlediğini detaylı olarak inceliyoruz."
+      }
+    ]
+  },
+  "AboutPageArrays": {
+    "values": [
+      {
+        "title": "Dürüstlük",
+        "desc": "Müvekkillerimizle ilişkilerimizde şeffaflık ve dürüstlük temel ilkemizdir. Her durumu olduğu gibi aktarır, gerçekçi beklentiler yönetiriz."
+      },
+      {
+        "title": "Uzmanlık",
+        "desc": "Hukuk sürekli gelişen bir alandır. Güncel mevzuat, içtihat ve uluslararası gelişmeleri takip ederek müvekkillerimize en güncel hukuki desteği sunarız."
+      },
+      {
+        "title": "Müvekkil Odaklılık",
+        "desc": "Her müvekkilin ihtiyacı ve durumu benzersizdir. Standart çözümler yerine, her müvekkil için özelleştirilmiş hukuki stratejiler geliştiririz."
+      },
+      {
+        "title": "Şeffaflık",
+        "desc": "Hukuki süreçler karmaşık olabilir; ancak müvekkillerimiz her aşamada nerede olduklarını bilmelidir. Düzenli raporlama ve açık iletişim sağlarız."
+      }
+    ],
+    "process": [
+      {
+        "step": "01",
+        "title": "İlk Görüşme",
+        "desc": "Ücretsiz ilk değerlendirme görüşmesinde durumunuzu ayrıntılı olarak dinliyor, hukuki süreç hakkında genel bilgi veriyoruz."
+      },
+      {
+        "step": "02",
+        "title": "Analiz",
+        "desc": "Dosyayı ve mevcut hukuki durumu derinlemesine inceliyor, riskleri ve fırsatları tespit ediyoruz."
+      },
+      {
+        "step": "03",
+        "title": "Strateji",
+        "desc": "Müvekkilimizin hedefleri doğrultusunda en uygun hukuki stratejiyi belirliyor, alternatif senaryoları değerlendiriyoruz."
+      },
+      {
+        "step": "04",
+        "title": "Çözüm",
+        "desc": "Belirlenen stratejiyi etkin biçimde uygulayarak müvekkilimize en iyi sonucu elde etmesinde destek oluyoruz."
+      }
+    ],
+    "whyUs": [
+      {
+        "title": "Uzmanlaşmış Yaklaşım",
+        "desc": "Her hukuk alanında derin uzmanlık. Genel hukuk yerine seçilmiş alanlarda mükemmeliyeti hedefliyoruz."
+      },
+      {
+        "title": "Ankara'nın Merkezinde",
+        "desc": "İdare ve yargı organlarına yakınlık; Ankara'nın hukuki ekosistemini derinlemesine biliyoruz."
+      },
+      {
+        "title": "Uluslararası Standartlar",
+        "desc": "Hizmet kalitesi ve etik standartlarımız, uluslararası hukuk bürosu benchmarkları doğrultusunda şekillendirilmiştir."
+      },
+      {
+        "title": "Erişilebilir İletişim",
+        "desc": "Müvekkillerimiz avukatlarına kolayca ulaşabilir. Belirsizlik ve bekleme sürelerini minimuma indiriyoruz."
+      }
+    ]
+  },
+  "TeamPage": {
+    "title": "Ekibimiz",
+    "breadcrumb": "Ekip",
+    "label": "Profesyonellerimiz",
+    "photoLabel": "PROFESYONEL FOTOĞRAF",
+    "bar": "Baro",
+    "lang": "Dil",
+    "edu": "Eğitim",
+    "areas": "Uzmanlık Alanları",
+    "ctaTitle": "Hukuki danışmanlık almak ister misiniz?",
+    "ctaDesc": "Ekibimizle iletişime geçin, durumunuzu değerlendirelim.",
+    "ctaBtn": "İletişime Geçin"
+  },
+  "TeamPageArrays": {
+    "attorneys": [
+      {
+        "name": "Av. Melih Çolak",
+        "title": "Kurucu Ortak",
+        "bar": "Ankara Barosu",
+        "languages": "Türkçe, İngilizce",
+        "areas": ["Ceza Hukuku", "Ticaret Hukuku", "İş Hukuku"],
+        "bio": [
+          "Gazi Üniversitesi Hukuk Fakültesi'nden mezun olduktan sonra ceza hukuku alanında uzmanlaşmıştır. Uzun yıllar boyunca Ankara'nın önde gelen hukuk bürolarında çalışmış, çeşitli ağır ceza davalarında savunmanlık yapmıştır.",
+          "Ticaret hukuku alanında da geniş bir deneyime sahip olan Melih Çolak, özellikle şirketler hukuku ve ticari uyuşmazlıklar konusunda müvekkillerine kapsamlı hukuki danışmanlık sunmaktadır.",
+          "ÇOLAK & KURU Avukatlık Ortaklığı'nı kurduğundan bu yana, uluslararası standartlarda hizmet anlayışını Ankara'da hayata geçirmek için çalışmaktadır."
+        ],
+        "education": "Gazi Üniversitesi Hukuk Fakültesi"
+      },
+      {
+        "name": "Av. Yağmur Çolak",
+        "title": "Kurucu Ortak",
+        "bar": "Ankara Barosu",
+        "languages": "Türkçe, İngilizce",
+        "areas": ["Bilişim Hukuku", "KVKK & Veri Koruma", "Ticaret Hukuku"],
+        "bio": [
+          "Gazi Üniversitesi Hukuk Fakültesi mezunu olan Yağmur Çolak, bilişim hukuku ve kişisel verilerin korunması alanlarında uzmanlaşmıştır. Türkiye'de KVKK'nın yürürlüğe girmesinden itibaren bu alanda aktif danışmanlık vermektedir.",
+          "Elektronik ticaret, siber suçlar ve internet hukuku konularında çok sayıda davada müvekkillerini temsil etmiştir. Dijital dönüşüm sürecindeki şirketlere hukuki uyum konusunda rehberlik etmektedir.",
+          "Aynı zamanda veri koruma hukuku alanında çeşitli konferanslara konuşmacı olarak katılmış ve sektör yayınlarına makaleler kaleme almıştır."
+        ],
+        "education": "Gazi Üniversitesi Hukuk Fakültesi"
+      }
+    ]
+  },
+  "ContactPage": {
+    "title": "İletişim",
+    "breadcrumb": "İletişim",
+    "label": "Bize Ulaşın",
+    "firmTitle": "ÇOLAK & KURU",
+    "firmDesc": "Avukatlık Ortaklığı",
+    "addressLabel": "Adres",
+    "phoneLabel": "Telefon",
+    "emailLabel": "E-posta",
+    "hoursLabel": "Çalışma Saatleri",
+    "hoursDescLine1": "Pazartesi – Cuma",
+    "hoursDescLine2": "09:00 – 18:00",
+    "mapLabel": "HARİTA",
+    "formTitle": "Mesaj Gönderin",
+    "formDesc": "Talebinizi en kısa sürede değerlendirip size dönüş yapacağız."
+  },
+  "ContactForm": {
+    "name": "Ad Soyad *",
+    "namePlaceholder": "Adınız ve soyadınız",
+    "nameErr": "Ad Soyad zorunludur.",
+    "email": "E-posta *",
+    "emailPlaceholder": "ornek@email.com",
+    "emailErr1": "E-posta zorunludur.",
+    "emailErr2": "Geçerli bir e-posta adresi girin.",
+    "phone": "Telefon",
+    "phonePlaceholder": "+90 5XX XXX XX XX",
+    "subject": "Konu *",
+    "subjectPlaceholder": "Konu Seçiniz",
+    "subjectErr": "Konu seçiniz.",
+    "message": "Mesajınız *",
+    "messagePlaceholder": "Hukuki durumunuzu kısaca açıklayın...",
+    "messageErr1": "Mesaj zorunludur.",
+    "messageErr2": "Mesaj en az 30 karakter olmalıdır.",
+    "consentLink": "Aydınlatma Metni",
+    "consentText": "",
+    "consentText2": "'ni okudum, kişisel verilerimin işlenmesini onaylıyorum. *",
+    "consentErr": "Onay vermeniz gerekmektedir.",
+    "btnSubmit": "Mesajı Gönder",
+    "btnLoading": "Gönderiliyor...",
+    "successTitle": "Mesajınız Alındı",
+    "successDesc": "Mesajınız alındı. En kısa sürede dönüş yapacağız."
+  },
+  "ContactFormArrays": {
+    "subjects": [
+      "Ceza Hukuku",
+      "Ticaret & Şirketler Hukuku",
+      "İş Hukuku",
+      "Bilişim Hukuku",
+      "KVKK & Veri Koruma",
+      "Diğer"
+    ]
+  },
+  "ServicesPage": {
+    "title": "Hizmetlerimiz",
+    "breadcrumb": "Hizmetler",
+    "label": "Uzmanlık Alanlarımız",
+    "sidebarLabel": "Hizmet Alanları",
+    "itemsLabel": "Bu Alanda Sunduklarımız",
+    "ctaBtn": "Bu Konuda Danışmanlık Alın"
+  },
+  "ServicesData": [
+    {
+      "id": "ceza-hukuku",
+      "title": "Ceza Hukuku",
+      "fullDescription": "Ceza hukuku, bireylerin en temel haklarının söz konusu olduğu bir hukuk dalıdır. ÇOLAK & KURU Avukatlık Ortaklığı olarak, müvekkillerimizin haklarını en üst düzeyde korumak için soruşturmanın ilk aşamasından nihai karara kadar yanlarında yer alıyoruz. Deneyimli avukat kadromuz; ağır ceza davalarından ekonomik suçlara, bilişim suçlarından örgütlü suç davalarına kadar geniş bir yelpazede savunmanlık hizmeti sunmaktadır. Her dava stratejisi, dosyanın özgün koşulları dikkate alınarak titizlikle hazırlanmaktadır.",
+      "items": [
+        "Soruşturma ve kovuşturma süreçlerinde savunmanlık",
+        "Ağır ceza davalarında temsil (cinayet, uyuşturucu, dolandırıcılık vb.)",
+        "Tutukluluk ve adli kontrol kararlarına itiraz",
+        "Şikâyet dilekçeleri ve suç duyurusu hazırlanması",
+        "Uzlaşma süreçleri ve alternatif uyuşmazlık çözümü",
+        "İstinaf ve temyiz aşamalarında hukuki temsil"
+      ]
+    },
+    {
+      "id": "ticaret-hukuku",
+      "title": "Ticaret & Şirketler Hukuku",
+      "fullDescription": "Ticaret hukuku, işletmelerin kuruluşundan tasfiyesine kadar her aşamada titiz bir hukuki yönetim gerektirmektedir. Büromuz; şirket kuruluşu ve yapılandırması, ticari sözleşmeler, pay devri, birleşme ve devralmalar ile ticari uyuşmazlıklar konularında kapsamlı danışmanlık sunmaktadır. Müvekkillerimizin ticari risklerini minimize ederken büyüme hedeflerini hukuki güvence altına alıyoruz.",
+      "items": [
+        "Şirket kuruluşu, yapılandırma ve yeniden yapılanma",
+        "Ticari sözleşmelerin hazırlanması, incelenmesi ve müzakeresi",
+        "Ortaklık anlaşmazlıkları ve pay devri işlemleri",
+        "Birleşme ve devralmalar (M&A) hukuki due diligence",
+        "Ticari uyuşmazlıklar ve dava takibi",
+        "Bayilik, franchise ve distribütörlük sözleşmeleri"
+      ]
+    },
+    {
+      "id": "is-hukuku",
+      "title": "İş ve İşçi Hukuku",
+      "fullDescription": "İş hukuku; işçi ve işveren arasındaki hukuki ilişkiyi, iş sözleşmelerini, fesih süreçlerini ve uyuşmazlık çözümünü kapsamaktadır. Büromuz, hem işverenler hem de çalışanlar için iş hukukunun tüm alanlarında uzman danışmanlık sunmaktadır. İşe iade davalarından toplu sözleşme süreçlerine, iş kazası tazminatlarından işyeri politikalarına kadar geniş bir hizmet yelpazesi sunuyoruz.",
+      "items": [
+        "İş sözleşmelerinin hazırlanması, incelenmesi ve müzakeresi",
+        "İşe iade davaları ve feshin geçersizliği talepleri",
+        "Kıdem ve ihbar tazminatı uyuşmazlıkları",
+        "İş güvencesi kapsamında fesih süreçleri yönetimi",
+        "İşyeri iç yönetmelikleri ve politikaların hazırlanması",
+        "İş kazası ve meslek hastalığı tazminat davaları"
+      ]
+    },
+    {
+      "id": "bilisim-hukuku",
+      "title": "Bilişim Hukuku",
+      "fullDescription": "Dijitalleşen dünyada bilişim hukuku, her geçen gün daha kritik bir alan haline gelmektedir. ÇOLAK & KURU olarak; siber suçlar, elektronik ticaret hukuku, internet içerik düzenlemesi ve dijital sözleşmeler konularında güncel mevzuat bilgisiyle danışmanlık sunıyoruz. 6563 sayılı Elektronik Ticaret Kanunu, 5651 sayılı İnternet Kanunu ve ilgili tüm mevzuat kapsamında müvekkillerimize rehberlik ediyoruz.",
+      "items": [
+        "Siber suçlar ve dijital delil süreçleri (bilirkişi koordinasyonu dahil)",
+        "Elektronik ticaret hukuku (6563 sayılı Kanun uyumu)",
+        "İnternet içerik kaldırma talepleri ve erişim engeli itirazları",
+        "Dijital sözleşmeler ve elektronik imza hukuku",
+        "Sosyal medya hukuku, kullanıcı hakları ve içerik yönetimi",
+        "Domain, marka ve telif hakkı ihlallerinde hukuki destek"
+      ]
+    },
+    {
+      "id": "kvkk",
+      "title": "KVKK & Veri Koruma",
+      "fullDescription": "6698 sayılı Kişisel Verilerin Korunması Kanunu, işletmeler için kapsamlı yükümlülükler doğurmaktadır. Büromuz; şirketlerin KVKK uyum süreçlerini başından sonuna kadar yönetiyor, veri işleme faaliyetlerini kayıt altına alıyor ve veri ihlali durumlarında hızlı müdahale sağlıyoruz. Ayrıca GDPR (AB Genel Veri Koruma Tüzüğü) kapsamında uluslararası veri transferlerine ilişkin danışmanlık da sunmaktayız.",
+      "items": [
+        "KVKK uyum projelerinin tasarımı ve yönetimi",
+        "VERBİS (Veri Sorumluları Sicil Bilgi Sistemi) kaydı ve güncellemesi",
+        "Aydınlatma metni, gizlilik politikası ve çerez politikası hazırlanması",
+        "Veri işleme sözleşmeleri (DPA) ve veri aktarım anlaşmaları",
+        "Veri ihlali bildirim süreçleri ve Kurul ile yazışmalar",
+        "KVKK kapsamında idari para cezalarına itiraz"
+      ]
+    }
+  ],
+  "KVKKServicePage": {
+    "title": "KVKK & Veri Koruma | Hizmetlerimiz",
+    "breadcrumb": "Hizmetler",
+    "label": "Hizmetlerimiz",
+    "heading": "KVKK & Veri Koruma",
+    "description": "Kişisel Verilerin Korunması Kanunu (KVKK) uyumu, modern iş dünyasında her ölçekten şirket için kritik bir yasal zorunluluk ve aynı zamanda marka itibarının temel bir unsurudur. ÇOLAK & KURU Avukatlık Ortaklığı olarak, müvekkillerimizin veri işleme süreçlerini en güncel mevzuata ve Kişisel Verileri Koruma Kurulu kararlarına tam uyumlu hale getirmeleri için uçtan uca danışmanlık hizmeti sunuyoruz.",
+    "description2": "Dijitalleşen süreçlerde veri haritasının çıkarılmasından, çalışan ve müşteri aydınlatma metinlerinin hazırlanmasına, idari ve teknik tedbirlerin hukuki altyapısının kurulmasından VERBİS kayıt sürecine kadar tüm aşamaları titizlikle yönetiyoruz. Olası bir veri ihlali durumunda şirketlerin hızlı ve yasalara uygun aksiyon alabilmesi için kriz yönetimi desteği sağlıyoruz.",
+    "itemsLabel": "Bu Alanda Sunduklarımız",
+    "items": [
+      "6698 sayılı Kanun uyum projesi ve hukuki risk analizi",
+      "VERBİS (Veri Sorumluları Sicil Bilgi Sistemi) kayıt ve süreç yönetimi",
+      "Olası veri ihlali bildirimi ve kriz yönetimi süreçleri",
+      "Kişisel verilere yönelik aydınlatma metni ve açık rıza beyanlarının hazırlanması",
+      "Veri işleme sözleşmeleri (DPA - Data Processing Agreement) ve yurt dışı veri aktarım taahhütnamelerinin düzenlenmesi",
+      "Şirket içi KVKK politikalarının, saklama ve imha politikalarının oluşturulması"
+    ],
+    "disclosureTitle": "Büromuzun Aydınlatma Metni",
+    "disclosureDesc": "ÇOLAK & KURU Avukatlık Ortaklığı olarak kişisel verilerinizi nasıl işlediğimizi detaylıca incelemek isterseniz, KVKK Aydınlatma Metnimizi görüntüleyebilirsiniz.",
+    "disclosureBtn": "KVKK Aydınlatma Metni'ni Okumak İçin Tıklayın →",
+    "ctaBtn": "Bu Konuda Danışmanlık Alın"
+  },
+  "KVKKDisclosurePage": {
+    "title": "KVKK Aydınlatma Metni",
+    "breadcrumb": "KVKK Aydınlatma Metni",
+    "label": "Yasal Belgeler",
+    "date": "6698 sayılı Kişisel Verilerin Korunması Kanunu Kapsamında Hazırlanmıştır · Ocak 2024",
+    "h2_1": "Veri Sorumlusunun Kimliği",
+    "p2_1": "Kişisel verileriniz, veri sorumlusu sıfatıyla ÇOLAK & KURU Avukatlık Ortaklığı tarafından 6698 sayılı Kişisel Verilerin Korunması Kanunu uyarınca işlenmektedir.",
+    "h2_2": "Kişisel Verilerin İşlenme Amaçları ve Hukuki Sebepleri",
+    "p2_2": "Kişisel verileriniz aşağıda belirtilen amaçlar ve hukuki sebepler çerçevesinde işlenmektedir:",
+    "purposes": [
+      { "p": "Hukuki danışmanlık hizmetinin sunulması", "l": "Sözleşmenin kurulması ve ifası (KVKK m.5/2-c)" },
+      { "p": "İletişim taleplerinizin yanıtlanması", "l": "Meşru menfaat (KVKK m.5/2-f)" },
+      { "p": "Yasal yükümlülüklerin yerine getirilmesi", "l": "Hukuki yükümlülük (KVKK m.5/2-ç)" },
+      { "p": "Müvekkil dosyalarının yönetimi", "l": "Sözleşmenin ifası (KVKK m.5/2-c)" }
+    ],
+    "h2_3": "İşlenen Kişisel Veri Kategorileri",
+    "categories": [
+      "Kimlik: Ad, soyad",
+      "İletişim: E-posta, telefon, adres",
+      "Hukuki süreç bilgileri: Dava/danışmanlık konusu bilgiler",
+      "İşlem güvenliği: IP adresi, log kayıtları"
+    ],
+    "h2_4": "Kişisel Verilerin Aktarımı",
+    "p2_4": "Kişisel verileriniz; kanunen zorunlu haller, mahkeme kararları ve yasal yükümlülükler dışında üçüncü kişilere aktarılmamaktadır. Avukatlık sırrı kapsamındaki bilgiler kesinlikle üçüncü kişilerle paylaşılmaz.",
+    "h2_5": "Kişisel Verilerin Saklanma Süresi",
+    "p2_5": "Kişisel verileriniz, Avukatlık Kanunu ve ilgili mevzuat kapsamındaki saklama yükümlülükleri çerçevesinde; en az 5 yıl, müvekkil ilişkisi devam ettiği sürece ve dava konusu için zamanaşımı süresi boyunca saklanmaktadır.",
+    "h2_6": "Veri Sahibi Olarak Haklarınız",
+    "p2_6": "KVKK'nın 11. maddesi uyarınca aşağıdaki haklara sahipsiniz:",
+    "rights": [
+      "Kişisel verilerinizin işlenip işlenmediğini öğrenme",
+      "Kişisel verileriniz işlenmişse buna ilişkin bilgi talep etme",
+      "Kişisel verilerinizin işlenme amacını ve bunların amacına uygun kullanılıp kullanılmadığını öğrenme",
+      "Yurt içinde veya yurt dışından kişisel verilerinizin aktarıldığı üçüncü kişileri bilme",
+      "Kişisel verilerinizin eksik veya yanlış işlenmiş olması hâlinde bunların düzeltilmesini isteme",
+      "Kişisel verilerinizin silinmesini veya yok edilmesini isteme",
+      "İşlenen verilerin münhasıran otomatik sistemler vasıtasıyla analiz edilmesi suretiyle aleyhinize bir sonucun ortaya çıkmasına itiraz etme",
+      "Kişisel verilerinizin kanuna aykırı olarak işlenmesi sebebiyle zarara uğramanız hâlinde zararın giderilmesini talep etme"
+    ],
+    "h2_7": "Başvuru Yöntemi",
+    "p2_7": "Yukarıda belirtilen haklarınızı kullanmak için aşağıdaki kanallardan bize ulaşabilirsiniz:",
+    "methods": [
+      "E-posta: kvkk@colakkuru.av.tr",
+      "Posta: Kızılay Mahallesi, Atatürk Bulvarı No:XX, Çankaya / Ankara",
+      "Islak imzalı dilekçe ile büroya bizzat başvuru"
+    ],
+    "p_final": "Başvurularınız en geç 30 gün içinde yanıtlanacaktır. Başvurunun yanıtsız kalması veya yetersiz bulmanız hâlinde Kişisel Verileri Koruma Kurulu'na şikâyette bulunma hakkınız saklıdır."
+  },
+  "PrivacyPage": {
+    "title": "Gizlilik Politikası",
+    "breadcrumb": "Gizlilik Politikası",
+    "label": "Yasal Belgeler",
+    "lastUpdate": "Son güncelleme: Ocak 2024",
+    "sections": [
+      {
+        "h": "1. Genel Bilgiler",
+        "p": "Bu Gizlilik Politikası, ÇOLAK & KURU Avukatlık Ortaklığı (\"Büromuz\") tarafından yönetilen web sitesi aracılığıyla toplanan kişisel verilerin nasıl işlendiğini açıklamaktadır. 6698 sayılı Kişisel Verilerin Korunması Kanunu (\"KVKK\") kapsamında Büromuz, veri sorumlusu sıfatını taşımaktadır."
+      },
+      {
+        "h": "2. Toplanan Veriler",
+        "p": "Web sitemiz aracılığıyla aşağıdaki kişisel veriler toplanabilmektedir:",
+        "list": [
+          "İletişim formu aracılığıyla: Ad, soyad, e-posta adresi, telefon numarası ve mesaj içeriği",
+          "Otomatik olarak: IP adresi, tarayıcı bilgisi, ziyaret süresi (yalnızca onay sonrası)",
+          "Çerezler aracılığıyla: Tercih ve oturum bilgileri (çerez politikamıza göre)"
+        ]
+      },
+      {
+        "h": "3. Verilerin İşlenme Amaçları",
+        "p": "Toplanan kişisel veriler aşağıdaki amaçlarla işlenmektedir:",
+        "list": [
+          "İletişim taleplerinizin yanıtlanması",
+          "Hukuki hizmet sunumu kapsamında danışmanlık süreçlerinin yürütülmesi",
+          "Yasal yükümlülüklerin yerine getirilmesi",
+          "Web sitesi güvenliğinin sağlanması"
+        ]
+      },
+      {
+        "h": "4. Verilerin Paylaşımı",
+        "p": "Kişisel verileriniz; yasal zorunluluklar dışında üçüncü kişilerle paylaşılmamaktadır. Hukuki danışmanlık ilişkisi kapsamında işlenen veriler, avukatlık meslek sırrı kapsamında korunmaktadır."
+      },
+      {
+        "h": "5. Veri Saklama Süresi",
+        "p": "Kişisel verileriniz, işlenme amacının gerektirdiği süre boyunca ve yasal saklama sürelerine uygun olarak muhafaza edilmektedir. İletişim formu verileri en fazla 3 yıl süreyle saklanmaktadır."
+      },
+      {
+        "h": "6. Veri Sahibi Hakları",
+        "p": "KVKK Madde 11 kapsamında aşağıdaki haklara sahipsiniz:",
+        "list": [
+          "Kişisel verilerinizin işlenip işlenmediğini öğrenme",
+          "İşlenmişse buna ilişkin bilgi talep etme",
+          "Verilerin eksik veya yanlış işlenmesi hâlinde düzeltilmesini isteme",
+          "KVKK'da öngörülen koşullar çerçevesinde silinmesini veya yok edilmesini isteme",
+          "İşlemeye itiraz etme",
+          "Otomatik sistemler vasıtasıyla oluşan sonuca itiraz etme",
+          "Zarara uğramanız hâlinde tazminat talep etme"
+        ]
+      },
+      {
+        "h": "7. İletişim",
+        "p": "Bu politika veya kişisel verilerinizin işlenmesine ilişkin sorularınız için:",
+        "contact": {
+          "email": "kvkk@colakkuru.av.tr",
+          "address": "Kızılay Mahallesi, Atatürk Bulvarı No:XX, Çankaya / Ankara"
+        }
+      }
+    ]
+  },
+  "BlogPage": {
+    "title": "Hukuki Gündem",
+    "breadcrumb": "Blog",
+    "label": "Makaleler & Değerlendirmeler",
+    "readMore": "Okumaya Devam Et",
+    "share": "Paylaş",
+    "relatedArticles": "İlgili Makaleler",
+    "categoryLabel": "Kategori",
+    "ctaTitle": "Bu konuda danışmanlık almak ister misiniz?",
+    "ctaText": "Hukuki durumunuzu değerlendirmek için ekibimizle iletişime geçin.",
+    "ctaButton": "İletişime Geçin",
+    "filterAll": "Tümü",
+    "home": "Ana Sayfa"
+  },
+  "BlogData": [
+    {
+      "slug": "yapay-zeka-ve-hukuk",
+      "category": "Bilişim Hukuku",
+      "date": "10 Ocak 2024",
+      "readTime": "6 dk okuma",
+      "title": "Yapay Zeka ve Hukuk: Mevcut Durum ve Beklentiler",
+      "excerpt": "Yapay zeka teknolojilerinin hukuk dünyasındaki yeri, telif hakları ve sorumluluk ekseninde değerlendiriliyor.",
+      "content": "## Yapay Zeka Teknolojilerinin Hukuki Boyutu\n\nYapay zeka teknolojilerinin hukuk dünyasındaki yeri, telif hakları ve sorumluluk ekseninde değerlendiriliyor.\n\n### Fikri Mülkiyet Hakları\n\nYapay zeka tarafından üretilen eserlerin telif hakkı korumasından yararlanıp yararlanamayacağı, son dönemin en çok tartışılan konularından biridir.\n\n> Teknolojik ilerleme, hukuk kurallarının esnekliğini ve uyarlanabilirliğini test etmektedir.\n\n## Sorumluluk Rejimi\n\nYapay zeka sistemlerinin neden olduğu zararlardan kimin sorumlu tutulacağı (üretici, kullanıcı veya sistemin kendisi) konusunda yeni yasal düzenlemelere ihtiyaç duyulmaktadır."
+    },
+    {
+      "slug": "kvkk-uyum-surecleri",
+      "category": "KVKK",
+      "date": "5 Ocak 2024",
+      "readTime": "4 dk okuma",
+      "title": "2024 Yılında KVKK Uyum Süreçlerinde Dikkat Edilmesi Gerekenler",
+      "excerpt": "Şirketlerin yeni yılda veri koruma stratejilerini nasıl güncellemeleri gerektiğine dair temel ipuçları.",
+      "content": "## 2024 Veri Koruma Stratejileri\n\nŞirketlerin yeni yılda veri koruma stratejilerini nasıl güncellemeleri gerektiğine dair temel ipuçları.\n\n### Güncel Riskler ve Çözümler\n\nVeri ihlallerinin maliyeti ve itibar kaybı riski her geçen gün artmaktadır. Bu nedenle proaktif bir yaklaşım benimsenmelidir.\n\n1. Veri envanterinin güncellenmesi\n2. Çalışan eğitimlerinin periyodik hale getirilmesi\n3. Teknik tedbirlerin sıkılaştırılması\n\n> Veri koruma bir varış noktası değil, sürekli devam eden bir yolculuktur."
+    },
+    {
+      "slug": "is-hukuku-yeni-duzenlemeler",
+      "category": "İş Hukuku",
+      "date": "28 Aralık 2023",
+      "readTime": "5 dk okuma",
+      "title": "İş Hukukunda Yeni Uzaktan Çalışma Düzenlemeleri",
+      "excerpt": "Pandemi sonrası kalıcı hale gelen uzaktan çalışma modellerinin yasal altyapısı ve işçi/işveren hakları.",
+      "content": "## Uzaktan Çalışmanın Yasal Çerçevesi\n\nPandemi sonrası kalıcı hale gelen uzaktan çalışma modellerinin yasal altyapısı ve işçi/işveren hakları.\n\n### Sözleşme Gereklilikleri\n\nUzaktan çalışma modeline geçişte iş sözleşmelerine ek protokoller eklenmesi zorunludur.\n\n- Çalışma saatlerinin belirlenmesi\n- Ekipman tedariki ve giderlerin karşılanması\n- İş sağlığı ve güvenliği önlemleri\n\n### İşçi Haklarının Korunması\n\nUzaktan çalışan işçiler, ofise gelen işçilerle aynı temel haklara sahiptir ve ayrımcılık yapılamaz."
+    }
+  ]
+}

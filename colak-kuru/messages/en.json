@@ -1,0 +1,542 @@
+{
+  "Common": {
+    "home": "Home"
+  },
+  "Navigation": {
+    "home": "Home",
+    "services": "Services",
+    "team": "Team",
+    "about": "About Us",
+    "blog": "Blog",
+    "contact": "Contact"
+  },
+  "Footer": {
+    "title1": "ÇOLAK",
+    "title2": "KURU",
+    "subtitle": "Attorneys at Law · Ankara",
+    "desc": "Ankara-based legal consultancy in criminal, commercial, labor, and IT law.",
+    "services": "Services",
+    "corporate": "Corporate",
+    "contact": "Contact",
+    "address1": "Kizilay District, Ataturk Boulevard No:XX",
+    "address2": "Cankaya, Ankara 06420",
+    "hours": "Mon–Fri, 09:00–18:00",
+    "rights": "© {year} ÇOLAK & KURU Attorneys at Law · All Rights Reserved."
+  },
+  "HomePage": {
+    "heroLocation": "ANKARA · TURKEY",
+    "heroTitle1": "Your Trusted Partner",
+    "heroTitle2": "in Legal Excellence.",
+    "heroSubtitle": "Ankara-based law firm specializing in criminal, commercial, labor, and IT law.",
+    "btnServices": "Explore Services",
+    "btnContact": "Get in Touch",
+    "whatWeDo": "What We Do",
+    "practiceAreas": "Practice Areas",
+    "practiceDesc": "Our deep practice areas designed with boutique care to meet our clients' expectations in complex legal disputes and critical business processes.",
+    "viewAll": "All Services",
+    "viewService": "Explore",
+    "aboutLabel": "About Our Firm",
+    "aboutTitle1": "Rooted in Ankara,",
+    "aboutTitle2": "International Standards.",
+    "aboutDesc1": "ÇOLAK & KURU Attorneys at Law is a boutique law firm based in the heart of Ankara, distinguished by its client-focused approach.",
+    "aboutDesc2": "Our firm offers in-depth expertise in criminal law, commercial law, labor law, IT law, and personal data protection. We blend international service standards with local legal knowledge.",
+    "btnAbout": "About Us",
+    "teamLabel": "Our Team",
+    "teamTitle": "Our Partners",
+    "viewProfile": "View Profile",
+    "blogLabel": "Articles",
+    "blogTitle": "Legal Agenda",
+    "allArticles": "All Articles",
+    "readMore": "Read More",
+    "ctaTitle1": "Contact us for",
+    "ctaTitle2": "legal consultancy.",
+    "ctaBtn": "Contact Form"
+  },
+  "AboutPage": {
+    "title": "About Us",
+    "breadcrumb": "About Us",
+    "label": "Our Firm",
+    "heading1": "ÇOLAK & KURU",
+    "heading2": "Attorneys at Law",
+    "p1": "ÇOLAK & KURU Attorneys at Law is an independent law firm operating in the center of Ankara. Founded by two founding partners, our firm set out with the vision of bringing the service quality of international law firms to Turkey's legal environment.",
+    "p2": "Our firm, which specializes in criminal law, commercial and corporate law, labor law, IT law, and protection of personal data (KVKK); provides comprehensive legal consultancy to both individual and corporate clients.",
+    "p3": "Ankara's central position in administration and judiciary strengthens our firm's competitive advantage. Our proximity to judicial authorities and administrative bodies allows us to offer faster and more effective legal solutions to our clients.",
+    "missionLabel": "Our Principles",
+    "missionTitle": "Mission & Values",
+    "missionDesc": "We combine legal excellence with ethical principles and a client-focused approach.",
+    "whyLabel": "The Difference",
+    "whyTitle": "Why ÇOLAK & KURU?",
+    "processLabel": "Our Process",
+    "processTitle": "How We Work",
+    "ethicsLabel": "Our Commitment",
+    "ethicsTitle": "Ethical Principles",
+    "ethicsDesc": "Our firm operates in full compliance with all ethical principles regulated in the Union of Turkish Bar Associations Professional Rules and the Attorneyship Law. Confidentiality, impartiality, and independence constitute the cornerstones of our professional ethics. Protecting client information, avoiding conflicts of interest, and acting in accordance with the principle of honesty are our firm's indispensable commitments."
+  },
+  "HomePageArrays": {
+    "practiceAreas": [
+      {
+        "id": "ceza-hukuku",
+        "title": "Criminal Law",
+        "desc": "Strong defense in investigation and prosecution processes. Removing arrest blocks and settlement processes in severe criminal cases."
+      },
+      {
+        "id": "ticaret-hukuku",
+        "title": "Commercial & Corporate Law",
+        "desc": "Comprehensive legal support in company establishment, commercial contracts, partnership disputes, and M&A transactions."
+      },
+      {
+        "id": "is-hukuku",
+        "title": "Labor & Employment Law",
+        "desc": "Expert consultancy on employment contracts, reinstatement cases, severance/notice pay, and job security issues."
+      },
+      {
+        "id": "bilisim-hukuku",
+        "title": "IT Law",
+        "desc": "Up-to-date expertise in cybercrimes, e-commerce, digital contracts, and social media law."
+      },
+      {
+        "id": "kvkk",
+        "title": "Data Protection & Privacy",
+        "desc": "Law No. 6698 compliance consultancy, VERBIS registration, data breach notification, and DPA preparation services."
+      }
+    ],
+    "team": [
+      {
+        "name": "Melih Colak, Esq.",
+        "title": "Founding Partner",
+        "bio": "Expert in criminal and commercial law. Graduate of Gazi University Faculty of Law. Member of the Ankara Bar Association.",
+        "areas": ["Criminal Law", "Commercial Law"]
+      },
+      {
+        "name": "Yagmur Colak, Esq.",
+        "title": "Founding Partner",
+        "bio": "Expert in IT law and Data Protection. Graduate of Gazi University Faculty of Law. Member of the Ankara Bar Association.",
+        "areas": ["IT Law", "Data Protection"]
+      }
+    ],
+    "blog": [
+      {
+        "slug": "kvkk-2024-guncellemeler",
+        "date": "January 12, 2024",
+        "category": "Data Protection",
+        "title": "2024 Changes in Data Protection: New Obligations Affecting Your Business",
+        "excerpt": "The new guideline decisions published by the Personal Data Protection Board at the beginning of 2024 create serious obligations, especially for e-commerce businesses."
+      },
+      {
+        "slug": "ticari-sozlesme-kritik-maddeler",
+        "date": "December 28, 2023",
+        "category": "Commercial Law",
+        "title": "5 Critical Clauses to Consider in Commercial Contracts",
+        "excerpt": "Clauses that might be overlooked in contracts, which form the basis of every commercial relationship, can lead to serious legal and financial consequences."
+      },
+      {
+        "slug": "ise-iade-davasi-sureci",
+        "date": "December 15, 2023",
+        "category": "Labor Law",
+        "title": "Reinstatement Case Process: Step-by-Step Legal Guide",
+        "excerpt": "The reinstatement case that employees can file in the event of unjustified termination is subject to specific time limits and conditions. We examine the process in detail."
+      }
+    ]
+  },
+  "AboutPageArrays": {
+    "values": [
+      {
+        "title": "Integrity",
+        "desc": "Transparency and integrity are our core principles in our relationships with clients. We present every situation as it is and manage realistic expectations."
+      },
+      {
+        "title": "Expertise",
+        "desc": "Law is a constantly evolving field. By following current legislation, case law, and international developments, we provide the most up-to-date legal support to our clients."
+      },
+      {
+        "title": "Client-Centricity",
+        "desc": "Every client's needs and situation are unique. Instead of standard solutions, we develop customized legal strategies for each client."
+      },
+      {
+        "title": "Transparency",
+        "desc": "Legal processes can be complex; but our clients should know where they are at every stage. We provide regular reporting and open communication."
+      }
+    ],
+    "process": [
+      {
+        "step": "01",
+        "title": "Initial Consultation",
+        "desc": "During the initial assessment meeting, we listen to your situation in detail and provide general information about the legal process."
+      },
+      {
+        "step": "02",
+        "title": "Analysis",
+        "desc": "We examine the file and current legal situation in depth, identifying risks and opportunities."
+      },
+      {
+        "step": "03",
+        "title": "Strategy",
+        "desc": "We determine the most appropriate legal strategy in line with our client's goals and evaluate alternative scenarios."
+      },
+      {
+        "step": "04",
+        "title": "Resolution",
+        "desc": "By effectively implementing the determined strategy, we support our client in achieving the best outcome."
+      }
+    ],
+    "whyUs": [
+      {
+        "title": "Specialized Approach",
+        "desc": "Deep expertise in all fields of law. We aim for excellence in selected areas rather than general law practices."
+      },
+      {
+        "title": "In the Heart of Ankara",
+        "desc": "Proximity to administrative and judicial bodies; we know Ankara's legal ecosystem deeply."
+      },
+      {
+        "title": "International Standards",
+        "desc": "Our service quality and ethical standards are shaped in line with international law firm benchmarks."
+      },
+      {
+        "title": "Accessible Communication",
+        "desc": "Our clients can easily reach their lawyers. We minimize uncertainty and waiting times."
+      }
+    ]
+  },
+  "TeamPage": {
+    "title": "Our Team",
+    "breadcrumb": "Team",
+    "label": "Our Professionals",
+    "photoLabel": "PROFESSIONAL PHOTO",
+    "bar": "Bar",
+    "lang": "Language",
+    "edu": "Education",
+    "areas": "Practice Areas",
+    "ctaTitle": "Would you like to get legal consultation?",
+    "ctaDesc": "Contact our team so we can evaluate your situation.",
+    "ctaBtn": "Contact Us"
+  },
+  "TeamPageArrays": {
+    "attorneys": [
+      {
+        "name": "Melih Colak, Esq.",
+        "title": "Founding Partner",
+        "bar": "Ankara Bar Association",
+        "languages": "Turkish, English",
+        "areas": ["Criminal Law", "Commercial Law", "Labor Law"],
+        "bio": [
+          "After graduating from Gazi University Faculty of Law, he specialized in criminal law. He worked in prominent law firms in Ankara for many years and served as a defense attorney in various severe criminal cases.",
+          "Melih Colak, who also has extensive experience in commercial law, provides comprehensive legal consultancy to his clients, especially in corporate law and commercial disputes.",
+          "Since founding ÇOLAK & KURU Attorneys at Law, he has been working to bring international service standards to Ankara."
+        ],
+        "education": "Gazi University Faculty of Law"
+      },
+      {
+        "name": "Yagmur Colak, Esq.",
+        "title": "Founding Partner",
+        "bar": "Ankara Bar Association",
+        "languages": "Turkish, English",
+        "areas": ["IT Law", "Data Protection", "Commercial Law"],
+        "bio": [
+          "Graduated from Gazi University Faculty of Law, Yagmur Colak specializes in IT law and personal data protection. She has been actively providing consultancy in this field since the Personal Data Protection Law (KVKK) came into force in Turkey.",
+          "She has represented clients in numerous cases regarding e-commerce, cybercrimes, and internet law. She guides companies in their digital transformation process regarding legal compliance.",
+          "She also participated as a speaker at various conferences in the field of data protection law and wrote articles for industry publications."
+        ],
+        "education": "Gazi University Faculty of Law"
+      }
+    ]
+  },
+  "ContactPage": {
+    "title": "Contact",
+    "breadcrumb": "Contact",
+    "label": "Get in Touch",
+    "firmTitle": "ÇOLAK & KURU",
+    "firmDesc": "Attorneys at Law",
+    "addressLabel": "Address",
+    "phoneLabel": "Phone",
+    "emailLabel": "Email",
+    "hoursLabel": "Business Hours",
+    "hoursDescLine1": "Monday – Friday",
+    "hoursDescLine2": "09:00 – 18:00",
+    "mapLabel": "MAP",
+    "formTitle": "Send a Message",
+    "formDesc": "We will evaluate your request and get back to you as soon as possible."
+  },
+  "ContactForm": {
+    "name": "Full Name *",
+    "namePlaceholder": "Your full name",
+    "nameErr": "Full Name is required.",
+    "email": "Email *",
+    "emailPlaceholder": "example@email.com",
+    "emailErr1": "Email is required.",
+    "emailErr2": "Enter a valid email address.",
+    "phone": "Phone",
+    "phonePlaceholder": "+90 5XX XXX XX XX",
+    "subject": "Subject *",
+    "subjectPlaceholder": "Select a Subject",
+    "subjectErr": "Please select a subject.",
+    "message": "Your Message *",
+    "messagePlaceholder": "Briefly describe your legal situation...",
+    "messageErr1": "Message is required.",
+    "messageErr2": "Message must be at least 30 characters.",
+    "consentLink": "Privacy Notice",
+    "consentText": "I have read the ",
+    "consentText2": ", and consent to the processing of my personal data. *",
+    "consentErr": "You must provide consent.",
+    "btnSubmit": "Send Message",
+    "btnLoading": "Sending...",
+    "successTitle": "Message Received",
+    "successDesc": "Your message has been received. We will get back to you shortly."
+  },
+  "ContactFormArrays": {
+    "subjects": [
+      "Criminal Law",
+      "Commercial & Corporate Law",
+      "Labor & Employment Law",
+      "IT Law",
+      "Data Protection & Privacy",
+      "Other"
+    ]
+  },
+  "ServicesPage": {
+    "title": "Our Services",
+    "breadcrumb": "Services",
+    "label": "Our Expertise",
+    "sidebarLabel": "Service Areas",
+    "itemsLabel": "What We Offer in This Area",
+    "ctaBtn": "Get Consultation on This Subject"
+  },
+  "ServicesData": [
+    {
+      "id": "ceza-hukuku",
+      "title": "Criminal Law",
+      "fullDescription": "Criminal law is a legal branch where the most fundamental rights of individuals are concerned. As ÇOLAK & KURU Attorneys at Law, we stand by our clients from the first stage of the investigation until the final decision to protect their rights at the highest level. Our experienced staff provides defense services in a wide range of cases, from high criminal court cases to economic crimes, from cybercrimes to organized crime cases. Each case strategy is meticulously prepared considering the unique conditions of the file.",
+      "items": [
+        "Defense in investigation and prosecution processes",
+        "Representation in high criminal court cases (murder, drugs, fraud, etc.)",
+        "Objection to detention and judicial control decisions",
+        "Preparation of complaints and criminal notifications",
+        "Mediation processes and alternative dispute resolution",
+        "Legal representation at the appeal and supreme court stages"
+      ]
+    },
+    {
+      "id": "ticaret-hukuku",
+      "title": "Commercial & Corporate Law",
+      "fullDescription": "Commercial law requires meticulous legal management at every stage, from the establishment to the liquidation of businesses. Our firm provides comprehensive consultancy on company establishment and structuring, commercial contracts, share transfers, mergers and acquisitions, and commercial disputes. While minimizing the commercial risks of our clients, we secure their growth targets legally.",
+      "items": [
+        "Company establishment, structuring, and restructuring",
+        "Preparation, review, and negotiation of commercial contracts",
+        "Partnership disputes and share transfer transactions",
+        "Mergers and Acquisitions (M&A) legal due diligence",
+        "Commercial disputes and case tracking",
+        "Dealership, franchise, and distributorship agreements"
+      ]
+    },
+    {
+      "id": "is-hukuku",
+      "title": "Labor & Employment Law",
+      "fullDescription": "Labor law covers the legal relationship between employee and employer, employment contracts, termination processes, and dispute resolution. Our firm offers expert consultancy in all areas of labor law for both employers and employees. We provide a wide range of services from reinstatement cases to collective agreement processes, from work accident compensations to workplace policies.",
+      "items": [
+        "Preparation, review, and negotiation of employment contracts",
+        "Reinstatement cases and claims for invalidity of termination",
+        "Severance and notice pay disputes",
+        "Management of termination processes within employment security",
+        "Preparation of internal workplace regulations and policies",
+        "Work accident and occupational disease compensation cases"
+      ]
+    },
+    {
+      "id": "bilisim-hukuku",
+      "title": "IT Law",
+      "fullDescription": "In a digitalizing world, IT law is becoming a more critical area every day. As ÇOLAK & KURU, we provide consultancy with up-to-date legislative knowledge on cybercrimes, e-commerce law, internet content regulation, and digital contracts. We guide our clients under the Electronic Commerce Law No. 6563, the Internet Law No. 5651, and all relevant legislation.",
+      "items": [
+        "Cybercrimes and digital evidence processes (including expert coordination)",
+        "E-commerce law (Compliance with Law No. 6563)",
+        "Internet content removal requests and objections to access blocks",
+        "Digital contracts and electronic signature law",
+        "Social media law, user rights, and content management",
+        "Legal support in domain, trademark, and copyright infringements"
+      ]
+    },
+    {
+      "id": "kvkk",
+      "title": "Data Protection & GDPR",
+      "fullDescription": "The Personal Data Protection Law No. 6698 (KVKK) creates comprehensive obligations for businesses. Our firm manages the KVKK compliance processes of companies from start to finish, records data processing activities, and provides rapid response in case of data breaches. We also provide consultancy on international data transfers under the GDPR (EU General Data Protection Regulation).",
+      "items": [
+        "Design and management of KVKK compliance projects",
+        "VERBIS (Data Controllers Registry) registration and updating",
+        "Preparation of disclosure notices, privacy policies, and cookie policies",
+        "Data processing agreements (DPA) and data transfer agreements",
+        "Data breach notification processes and correspondence with the Board",
+        "Objections to administrative fines within the scope of KVKK"
+      ]
+    }
+  ],
+  "KVKKServicePage": {
+    "title": "KVKK & Data Protection | Our Services",
+    "breadcrumb": "Services",
+    "label": "Our Services",
+    "heading": "KVKK & Data Protection",
+    "description": "Compliance with the Personal Data Protection Law (KVKK) is a critical legal obligation for companies of all sizes in the modern business world and also a fundamental element of brand reputation. As ÇOLAK & KURU Attorneys at Law, we provide end-to-end consultancy services to ensure our clients' data processing activities are fully compliant with the latest legislation and the decisions of the Personal Data Protection Board.",
+    "description2": "We meticulously manage all stages from extracting the data map in digitalized processes to preparing employee and customer disclosure texts, from establishing the legal infrastructure of administrative and technical measures to the VERBIS registration process. In case of a possible data breach, we provide crisis management support so that companies can take fast and legal actions.",
+    "itemsLabel": "What We Offer in This Area",
+    "items": [
+      "Law No. 6698 compliance project and legal risk analysis",
+      "VERBIS (Data Controllers Registry) registration and process management",
+      "Notification of potential data breaches and crisis management processes",
+      "Preparation of disclosure texts and explicit consent statements for personal data",
+      "Drafting data processing agreements (DPA) and international data transfer commitments",
+      "Creating internal KVKK policies, retention and destruction policies"
+    ],
+    "disclosureTitle": "Our Law Firm's Disclosure Text",
+    "disclosureDesc": "As ÇOLAK & KURU Attorneys at Law, if you wish to examine in detail how we process your personal data, you can view our KVKK Disclosure Text.",
+    "disclosureBtn": "Click Here to Read the KVKK Disclosure Text →",
+    "ctaBtn": "Get Consultation on This Subject"
+  },
+  "KVKKDisclosurePage": {
+    "title": "KVKK Disclosure Text",
+    "breadcrumb": "KVKK Disclosure Text",
+    "label": "Legal Documents",
+    "date": "Prepared within the scope of the Personal Data Protection Law No. 6698 · January 2024",
+    "h2_1": "Identity of the Data Controller",
+    "p2_1": "Your personal data is processed by ÇOLAK & KURU Attorneys at Law in the capacity of data controller in accordance with the Personal Data Protection Law No. 6698.",
+    "h2_2": "Purposes and Legal Grounds for Processing Personal Data",
+    "p2_2": "Your personal data is processed within the framework of the purposes and legal grounds specified below:",
+    "purposes": [
+      { "p": "Provision of legal consultancy services", "l": "Establishment and performance of the contract (KVKK art.5/2-c)" },
+      { "p": "Responding to your communication requests", "l": "Legitimate interest (KVKK art.5/2-f)" },
+      { "p": "Fulfillment of legal obligations", "l": "Legal obligation (KVKK art.5/2-ç)" },
+      { "p": "Management of client files", "l": "Performance of the contract (KVKK art.5/2-c)" }
+    ],
+    "h2_3": "Processed Personal Data Categories",
+    "categories": [
+      "Identity: Name, surname",
+      "Communication: E-mail, phone, address",
+      "Legal process information: Information on the subject of the lawsuit/consultancy",
+      "Transaction security: IP address, log records"
+    ],
+    "h2_4": "Transfer of Personal Data",
+    "p2_4": "Your personal data is not transferred to third parties except for legally mandatory situations, court decisions, and legal obligations. Information within the scope of attorney privilege is strictly not shared with third parties.",
+    "h2_5": "Retention Period of Personal Data",
+    "p2_5": "Your personal data is stored within the framework of the storage obligations under the Attorneyship Law and relevant legislation; for at least 5 years, as long as the client relationship continues and for the limitation period for the subject of the lawsuit.",
+    "h2_6": "Your Rights as a Data Subject",
+    "p2_6": "Under Article 11 of the KVKK, you have the following rights:",
+    "rights": [
+      "Learning whether your personal data is processed",
+      "Requesting information if your personal data has been processed",
+      "Learning the purpose of processing your personal data and whether they are used in accordance with their purpose",
+      "Knowing the third parties to whom your personal data is transferred domestically or abroad",
+      "Requesting correction of your personal data if it is incomplete or incorrectly processed",
+      "Requesting the deletion or destruction of your personal data",
+      "Objecting to the occurrence of a result against you by analyzing the processed data exclusively through automated systems",
+      "Requesting compensation for damages in case you suffer damage due to the unlawful processing of your personal data"
+    ],
+    "h2_7": "Application Method",
+    "p2_7": "To exercise your rights stated above, you can contact us through the following channels:",
+    "methods": [
+      "E-mail: kvkk@colakkuru.av.tr",
+      "Mail: Kızılay Mahallesi, Atatürk Bulvarı No:XX, Çankaya / Ankara",
+      "Application in person to the office with a wet-signed petition"
+    ],
+    "p_final": "Your applications will be answered within 30 days at the latest. If the application remains unanswered or you find it insufficient, you reserve the right to complain to the Personal Data Protection Board."
+  },
+  "PrivacyPage": {
+    "title": "Privacy Policy",
+    "breadcrumb": "Privacy Policy",
+    "label": "Legal Documents",
+    "lastUpdate": "Last update: January 2024",
+    "sections": [
+      {
+        "h": "1. General Information",
+        "p": "This Privacy Policy explains how personal data collected through the website managed by ÇOLAK & KURU Attorneys at Law ('Our Office') is processed. Under the Personal Data Protection Law No. 6698 ('KVKK'), our Office holds the capacity of data controller."
+      },
+      {
+        "h": "2. Collected Data",
+        "p": "The following personal data may be collected through our website:",
+        "list": [
+          "Through the contact form: Name, surname, e-mail address, phone number, and message content",
+          "Automatically: IP address, browser information, visit duration (only after consent)",
+          "Through cookies: Preference and session information (according to our cookie policy)"
+        ]
+      },
+      {
+        "h": "3. Purposes of Processing Data",
+        "p": "The collected personal data are processed for the following purposes:",
+        "list": [
+          "Responding to your communication requests",
+          "Carrying out consultancy processes within the scope of provision of legal services",
+          "Fulfillment of legal obligations",
+          "Ensuring website security"
+        ]
+      },
+      {
+        "h": "4. Sharing of Data",
+        "p": "Your personal data is not shared with third parties except for legal obligations. Data processed within the scope of a legal consultancy relationship is protected within the scope of attorney professional privilege."
+      },
+      {
+        "h": "5. Data Retention Period",
+        "p": "Your personal data is preserved for the duration required by the purpose of processing and in accordance with legal retention periods. Contact form data is stored for a maximum of 3 years."
+      },
+      {
+        "h": "6. Data Subject Rights",
+        "p": "Under Article 11 of the KVKK, you have the following rights:",
+        "list": [
+          "Learning whether your personal data is processed",
+          "Requesting information related to processing if it has been processed",
+          "Requesting correction of data if it is incomplete or incorrectly processed",
+          "Requesting deletion or destruction of data within the framework of the conditions provided for in the KVKK",
+          "Objecting to processing",
+          "Objecting to the result occurring through automated systems",
+          "Requesting compensation in case you suffer damage"
+        ]
+      },
+      {
+        "h": "7. Contact",
+        "p": "For your questions regarding this policy or the processing of your personal data:",
+        "contact": {
+          "email": "kvkk@colakkuru.av.tr",
+          "address": "Kızılay Mahallesi, Atatürk Bulvarı No:XX, Çankaya / Ankara"
+        }
+      }
+    ]
+  },
+  "BlogPage": {
+    "title": "Legal Agenda",
+    "breadcrumb": "Blog",
+    "label": "Articles & Reviews",
+    "readMore": "Continue Reading",
+    "share": "Share",
+    "relatedArticles": "Related Articles",
+    "categoryLabel": "Category",
+    "ctaTitle": "Would you like to receive consultancy on this subject?",
+    "ctaText": "Contact our team to evaluate your legal situation.",
+    "ctaButton": "Get in Touch",
+    "filterAll": "All",
+    "home": "Home"
+  },
+  "BlogData": [
+    {
+      "slug": "yapay-zeka-ve-hukuk",
+      "category": "IT Law",
+      "date": "January 10, 2024",
+      "readTime": "6 min read",
+      "title": "Artificial Intelligence and Law: Current Status and Expectations",
+      "excerpt": "The place of artificial intelligence technologies in the world of law is being evaluated in terms of copyright and responsibility.",
+      "content": "## Legal Dimensions of AI Technologies\n\nThe place of artificial intelligence technologies in the world of law is evaluated within the framework of copyright and responsibility.\n\n### Intellectual Property Rights\n\nWhether works produced by artificial intelligence can benefit from copyright protection is one of the most discussed topics recently.\n\n> Technological progress tests the flexibility and adaptability of legal rules.\n\n## Liability Regime\n\nThere is a need for new legal regulations regarding who will be held responsible for damages caused by AI systems (producer, user, or the system itself)."
+    },
+    {
+      "slug": "kvkk-uyum-surecleri",
+      "category": "KVKK",
+      "date": "January 5, 2024",
+      "readTime": "4 min read",
+      "title": "What to Consider in KVKK Compliance Processes in 2024",
+      "excerpt": "Key tips on how companies should update their data protection strategies in the new year.",
+      "content": "## 2024 Data Protection Strategies\n\nKey tips on how companies should update their data protection strategies in the new year.\n\n### Current Risks and Solutions\n\nThe cost of data breaches and the risk of loss of reputation are increasing day by day. Therefore, a proactive approach should be adopted.\n\n1. Updating the data inventory\n2. Making employee training periodic\n3. Tightening technical measures\n\n> Data protection is not a destination, but a continuous journey."
+    },
+    {
+      "slug": "is-hukuku-yeni-duzenlemeler",
+      "category": "Labor Law",
+      "date": "December 28, 2023",
+      "readTime": "5 min read",
+      "title": "New Remote Working Regulations in Labor Law",
+      "excerpt": "The legal infrastructure of remote working models that became permanent after the pandemic and employee/employer rights.",
+      "content": "## Legal Framework of Remote Working\n\nThe legal infrastructure of remote working models that became permanent after the pandemic and employee/employer rights.\n\n### Contract Requirements\n\nIt is mandatory to add additional protocols to employment contracts when switching to the remote working model.\n\n- Determination of working hours\n- Supply of equipment and covering expenses\n- Occupational health and safety measures\n\n### Protection of Employee Rights\n\nRemote workers have the same basic rights as workers coming to the office, and no discrimination can be made."
+    }
+  ]
+}
